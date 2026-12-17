@@ -1,3 +1,5 @@
+[학습 허브](https://kapanet-dev.github.io/) · [MCP 설치](https://kapanet-dev.github.io/kapa_mcp/) · [자료 안내](https://kapanet-dev.github.io/#resources)
+
 # kapa_runtime
 
 ## 아파트 매매·전월세 자료 찾기
